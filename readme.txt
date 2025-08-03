@@ -1,3 +1,8 @@
+Project Description: Multi-Parameter Radiomics Feature Graph Neural Network
+Innovation: Using three discretization parameters with fixed bin sizes of 32, 64, and 128, and 23 filters, the project constructs a graph structure using feature vectors extracted from the tumor region under each parameter as vertices. Four fusion methods (input fusion, feature fusion, graph fusion, and decision fusion) are employed for multimodal fusion.
+
+
+
 Environment:
 Python 3.10.16
 pytorch 2.5.1
@@ -7,6 +12,8 @@ pytorch_geometric 2.6.1
 Environment Details: environment.yml
 Environment Installation Code: conda env create -f /path/to/destination/environment.yml
 Activate the environment: conda activate your_env_name
+
+
 
 File Description:
 HNC_data: Graph Structure Construction
